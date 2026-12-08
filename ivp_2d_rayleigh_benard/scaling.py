@@ -14,7 +14,7 @@ except ImportError:
 
 
 # Scaling run parameters
-Nz = [16, 24, 32, 48, 64, 96, 128, 192, 256, 512]
+Nz = [32, 48, 64, 96, 128, 192, 256, 512, 768]
 resolutions = [(4*n, n) for n in Nz]
 dtype = np.float64
 
